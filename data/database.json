@@ -6,7 +6,89 @@
       "year": 2023,
       "location": "Philadelphia",
       "condition": "MS-65",
-      "price": 1
+      "price": 1,
+      "related_products": ["142b", "142c"]
+    },
+    {
+      "id": "142b",
+      "denomination": "Dime",
+      "year": 2022,
+      "location": "Denver",
+      "condition": "AU-58",
+      "price": 0.5,
+      "related_products": ["142a", "142d"]
+    },
+    {
+      "id": "142c",
+      "denomination": "Nickel",
+      "year": 2021,
+      "location": "San Francisco",
+      "condition": "PR-68",
+      "price": 2,
+      "related_products": ["142a", "142e"]
+    },
+    {
+      "id": "142d",
+      "denomination": "Penny",
+      "year": 2020,
+      "location": "Philadelphia",
+      "condition": "MS-63",
+      "price": 0.25,
+      "related_products": ["142b", "142f"]
+    },
+    {
+      "id": "142e",
+      "denomination": "Half Dollar",
+      "year": 2019,
+      "location": "Denver",
+      "condition": "MS-60",
+      "price": 5,
+      "related_products": ["142c", "142g"]
+    },
+    {
+      "id": "142f",
+      "denomination": "Dollar",
+      "year": 2018,
+      "location": "San Francisco",
+      "condition": "PR-69",
+      "price": 10,
+      "related_products": ["142d", "142h"]
+    },
+    {
+      "id": "142g",
+      "denomination": "Quarter",
+      "year": 2017,
+      "location": "Philadelphia",
+      "condition": "AU-55",
+      "price": 0.75,
+      "related_products": ["142e", "142i"]
+    },
+    {
+      "id": "142h",
+      "denomination": "Dime",
+      "year": 2016,
+      "location": "Denver",
+      "condition": "MS-66",
+      "price": 0.6,
+      "related_products": ["142f", "142j"]
+    },
+    {
+      "id": "142i",
+      "denomination": "Nickel",
+      "year": 2015,
+      "location": "San Francisco",
+      "condition": "PR-67",
+      "price": 1.5,
+      "related_products": ["142g", "142a"]
+    },
+    {
+      "id": "142j",
+      "denomination": "Penny",
+      "year": 2014,
+      "location": "Philadelphia",
+      "condition": "MS-64",
+      "price": 0.3,
+      "related_products": ["142h", "142b"]
     }
   ]
 }
